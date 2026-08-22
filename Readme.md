@@ -171,4 +171,34 @@ for (Document doc : results) {
 
 ---
 
+## ⚠️ Common Issues
 
+| Issue                  | Cause                | Fix                 |
+| ---------------------- | -------------------- | ------------------- |
+| Same answer every time | No context retrieved | Check vector store  |
+| Empty results          | Documents not loaded | Verify PDF loading  |
+| Model not responding   | Ollama not running   | Start Ollama        |
+| Wrong output           | Prompt issue         | Fix prompt template |
+
+---
+
+## 🔮 Future Improvements
+
+* Persist vector store to disk
+* Add multiple document support
+* Improve prompt engineering
+* Add UI (React/Angular)
+* Use advanced vector DB (Pinecone, Weaviate)
+
+---
+
+## 🙌 Author
+
+**Rohit Talathi**
+Java Developer | Spring Boot | AI Enthusiast
+
+---
+
+## ⭐ If you like this project
+
+Give it a ⭐ on GitHub and share!
